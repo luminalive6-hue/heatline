@@ -1,0 +1,6 @@
+{
+  "name": "Heatline",
+  "description": "A tactical first-person cops vs robbers shooter with drivable cars where you can drive and shoot at the same time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
